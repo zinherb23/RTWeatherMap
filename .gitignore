@@ -1,0 +1,15 @@
+build/
+build-*/
+*.user
+*.qm
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+.vscode/
+.idea/
+
+config.ini
+_full_version_backup/
+*.autosave
+.qtcreator/
+
