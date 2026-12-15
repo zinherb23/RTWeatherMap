@@ -2,7 +2,11 @@
 
 這是一個基於Qt 6 Widgets的即時天氣地圖。透過QNetworkAccessManager、 QNetworkRequest、 QNetworkReply下載中央氣象署的即時觀測資料，再解析JSON取得所需資訊。右側表格以QAbstractTableModel搭配QTableView建構，並透過QSortFilterProxyModel進行排序，以不影響原始資料的順序。左側地圖以QGraphicsPixmapItem將圖片載入QGraphicsScene，由QGraphicsView顯示，並在地圖上加入基於QGraphicsObject的觀測站標記。此外，使用QToolBar提供手動更新與關閉程式的功能，並以QTimer定時自動更新資料。
 
-![即時天氣地圖。選取台中圖示。表格內容依溫度高低排序。](resources/images/screenshot.png)
+<p align="center">
+  <img src="resources/images/screenshot.png" alt="即時天氣地圖。選取台中圖示。表格內容依溫度高低排序。">
+  <br>
+  <sub>即時天氣地圖。選取台中圖示。表格內容依溫度高低排序。</sub>
+</p>
 
 # Real Time Weather Map
 
